@@ -1,11 +1,6 @@
 # HDFS Anomaly Detection — Multi-Agent PoC
 
-A proof-of-concept for real-time failure detection on HDFS log streams using a
-multi-agent pipeline with an **LSTM-based** anomaly detector. This PoC accompanies
-a BS thesis at Deree ACG on *Multi-Agent Log Stream Analysis for Real-Time Failure
-Detection and Autonomous Response*. The full thesis explores Transformer encoding
-and Autoencoder compression in addition to LSTM; this PoC focuses on the LSTM
-temporal-modelling component end-to-end.
+A proof-of-concept for real-time failure detection on HDFS log streams. An LSTM scorer drives a multi-agent pipeline that detects anomalies, diagnoses the failure type, and plans an automated response (restart or escalate).
 
 ## Pipeline
 
